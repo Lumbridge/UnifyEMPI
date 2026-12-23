@@ -5,3 +5,7 @@ overrides:
   sharp: 0.35.5
   # Mermaid 11 requests KaTeX 0.16; 0.18.2 fixes GHSA-238p-pmpm-9mq7.
   katex: 0.18.2
+  # SVGO 4.1 requests css-select 6 and css-what 7; these majors fix the css-what
+  # and domutils advisories (GHSA-4x64-245j-54h4, GHSA-42h4-gpjh-8xhf and others).
+  svgo>css-select: ^7.0.0
+  svgo>css-what: ^8.1.0
