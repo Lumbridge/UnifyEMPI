@@ -128,11 +128,6 @@
         "resolved": "3.1.7",
         "contentHash": "IW1yX9viarFl/Dsio5G+pM90JkOSW4xhAiJcKxPPF5rzyp2/yCpieWju8G99QLEmaQeze2uQMEskUBA59YZmkw=="
       },
-      "Microsoft.Bcl.Cryptography": {
-        "type": "Transitive",
-        "resolved": "10.0.2",
-        "contentHash": "LG9Yll3B5aNpxv0+D47g6LiOiKBIlodhcHdQwcYzo8VeexFLGqx5ymetmA2aBRyo9cCcWsQWrFsdbsr8LvmWDw=="
-      },
       "Microsoft.IdentityModel.Abstractions": {
         "type": "Transitive",
         "resolved": "8.19.2",
@@ -251,9 +246,9 @@
       "unifyempi.fhir.r4": {
         "type": "Project",
         "dependencies": {
-          "UnifyEmpi.Application": "[1.0.0, )",
           "Firely.Fhir.Validation.R4": "[3.3.0, )",
-          "Hl7.Fhir.R4": "[6.3.0, )"
+          "Hl7.Fhir.R4": "[6.3.0, )",
+          "UnifyEmpi.Application": "[1.0.0, )"
         }
       },
       "unifyempi.storage.abstractions": {
@@ -265,9 +260,9 @@
       "unifyempi.storage.gcp": {
         "type": "Project",
         "dependencies": {
+          "Google.Apis.CloudHealthcare.v1": "[1.74.0.4149, )",
           "UnifyEmpi.Fhir.R4": "[1.0.0, )",
-          "UnifyEmpi.Storage.Abstractions": "[1.0.0, )",
-          "Google.Apis.CloudHealthcare.v1": "[1.74.0.4149, )"
+          "UnifyEmpi.Storage.Abstractions": "[1.0.0, )"
         }
       },
       "unifyempi.storage.inmemory": {
@@ -305,6 +300,12 @@
         "dependencies": {
           "Hl7.Fhir.Conformance": "6.3.0"
         }
+      },
+      "Microsoft.Bcl.Cryptography": {
+        "type": "CentralTransitive",
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "RwBTKBhOWE9vu8iX9RQPoEooRSaBwGdQMK+fRRjzan21cmjstnitC5d31xmxzdtXnpxXSFVhw1GZFOIo7NTHkA=="
       }
     }
   }

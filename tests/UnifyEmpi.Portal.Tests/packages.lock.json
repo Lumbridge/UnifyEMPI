@@ -121,11 +121,6 @@
         "resolved": "10.0.10",
         "contentHash": "Kks+OpQlP/eWQhnTjkiv0H9kc9Uqa7ieAzNV62yJpZ8Ips/WwpfpwrwZUKzV83CBJaBl5OI7J2XxVVTC8vah/Q=="
       },
-      "Microsoft.Bcl.Cryptography": {
-        "type": "Transitive",
-        "resolved": "10.0.2",
-        "contentHash": "LG9Yll3B5aNpxv0+D47g6LiOiKBIlodhcHdQwcYzo8VeexFLGqx5ymetmA2aBRyo9cCcWsQWrFsdbsr8LvmWDw=="
-      },
       "Microsoft.CodeCoverage": {
         "type": "Transitive",
         "resolved": "18.8.1",
@@ -587,23 +582,23 @@
       "unifyempi.fhir.r4": {
         "type": "Project",
         "dependencies": {
-          "UnifyEmpi.Application": "[1.0.0, )",
           "Firely.Fhir.Validation.R4": "[3.3.0, )",
-          "Hl7.Fhir.R4": "[6.3.0, )"
+          "Hl7.Fhir.R4": "[6.3.0, )",
+          "UnifyEmpi.Application": "[1.0.0, )"
         }
       },
       "unifyempi.portal": {
         "type": "Project",
         "dependencies": {
-          "UnifyEmpi.Application": "[1.0.0, )",
-          "UnifyEmpi.Fhir.R4": "[1.0.0, )",
-          "UnifyEmpi.Storage.Gcp": "[1.0.0, )",
-          "UnifyEmpi.Storage.InMemory": "[1.0.0, )",
           "Microsoft.AspNetCore.Authentication.OpenIdConnect": "[10.0.10, )",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "[1.17.0, )",
           "OpenTelemetry.Extensions.Hosting": "[1.17.0, )",
           "OpenTelemetry.Instrumentation.AspNetCore": "[1.17.0, )",
-          "OpenTelemetry.Instrumentation.Http": "[1.17.0, )"
+          "OpenTelemetry.Instrumentation.Http": "[1.17.0, )",
+          "UnifyEmpi.Application": "[1.0.0, )",
+          "UnifyEmpi.Fhir.R4": "[1.0.0, )",
+          "UnifyEmpi.Storage.Gcp": "[1.0.0, )",
+          "UnifyEmpi.Storage.InMemory": "[1.0.0, )"
         }
       },
       "unifyempi.storage.abstractions": {
@@ -615,9 +610,9 @@
       "unifyempi.storage.gcp": {
         "type": "Project",
         "dependencies": {
+          "Google.Apis.CloudHealthcare.v1": "[1.74.0.4149, )",
           "UnifyEmpi.Fhir.R4": "[1.0.0, )",
-          "UnifyEmpi.Storage.Abstractions": "[1.0.0, )",
-          "Google.Apis.CloudHealthcare.v1": "[1.74.0.4149, )"
+          "UnifyEmpi.Storage.Abstractions": "[1.0.0, )"
         }
       },
       "unifyempi.storage.inmemory": {
@@ -664,6 +659,12 @@
         "dependencies": {
           "Microsoft.IdentityModel.Protocols.OpenIdConnect": "8.19.2"
         }
+      },
+      "Microsoft.Bcl.Cryptography": {
+        "type": "CentralTransitive",
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "RwBTKBhOWE9vu8iX9RQPoEooRSaBwGdQMK+fRRjzan21cmjstnitC5d31xmxzdtXnpxXSFVhw1GZFOIo7NTHkA=="
       },
       "Microsoft.Extensions.Hosting": {
         "type": "CentralTransitive",
